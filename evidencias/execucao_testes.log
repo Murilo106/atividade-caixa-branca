@@ -1,0 +1,13 @@
+=== EXECUTANDO TESTES CAIXA BRANCA - MODO: LEGADO ===
+[PASSOU] CT-01: PIX sem desconto VIP
+[PASSOU] CT-02: CREDITO à vista (1 parcela = 3%)
+[PASSOU] CT-03: CREDITO parcelado (3 parcelas = 8%) + VIP (> 100)
+[PASSOU] CT-04: Limite VIP exato (subtotal == 100.0 não ganha desconto)
+[FALHOU] CT-05: Forma de pagamento desconhecida -> FALHA DO LEGADO: aceitou pagamento desconhecido
+[FALHOU] CT-06: Pagamento nulo -> FALHA DO LEGADO: engoliu NullPointerException no catch vazio
+[FALHOU] CT-07: Array nulo e vazamento de estado entre chamadas -> FALHA DO LEGADO: preservou aprovado=true
+[FALHOU] CT-08: Preço negativo na lista -> FALHA DO LEGADO: ignorou item negativo
+[FALHOU] CT-09: Parcelas negativas ou zero -> FALHA DO LEGADO: aceitou parcelas inválidas
+[FALHOU] CT-10: Pedido vazio (total zero) -> FALHA DO LEGADO: aprovou pedido vazio
+
+=== RESUMO (LEGADO): Total=10 | Passou=4 | Falhou=6 ===
